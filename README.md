@@ -2,7 +2,7 @@
 
 GeoIntel AI collects global news, resolves which country each story is about, scores it for geopolitical risk, and renders the result as a live world alert map and intelligence feed.
 
-🚀 Features
+🚀 Features 
 
 📰 Multi-Source News Ingestion
 - RSS feeds from major international outlets (BBC, Al Jazeera, Guardian, DW, France 24, TASS and more)
