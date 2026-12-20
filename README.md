@@ -101,6 +101,13 @@ npm run dev                    # http://localhost:3000
 VITE_API_URL=https://your-backend.onrender.com npm run build
 ```
 
+🚀 Deployment
+
+- The backend runs as a Render web service on the free plan, with a Render Postgres database passed in `DATABASE_URL`.
+- `GET /health` reports pipeline status: article counts, attribution rate and providers.
+- The GitHub Actions workflow "Keep API awake and news fresh" ([.github/workflows/keepalive.yml](.github/workflows/keepalive.yml)) pings `/health` every 10 minutes. This stops the free Render instance from sleeping and keeps the news fresh. It reads the repo variable `API_URL` and the optional secret `ADMIN_API_KEY`.
+- GitHub turns off scheduled workflows after 60 days with no repository activity. A push to `main` turns the scheduler back on.
+
 🔌 API
 
 | Method | Endpoint | Purpose |
